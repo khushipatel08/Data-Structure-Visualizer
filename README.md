@@ -1,80 +1,40 @@
+# 🌳 Data Structure Visualizer
 
-# Data Structure Visualizer
+An interactive web-based project designed to make learning Data Structures and Algorithms easier through visual representations and animations.
 
-A beginner-friendly interactive web application that helps students understand Data Structures and Algorithms through visual representations.
+![Project Cover](screenshots/project-cover.png)
 
-## Features
+## 🚀 Features
 
-### 1. Stack Visualizer
-- Push operation
-- Pop operation
-- Peek operation
-- Clear Stack
-- Stack size and top element
+- **Stack:** Push, Pop, Peek and Clear operations.
+- **Queue:** Enqueue, Dequeue, Front and Rear operations.
+- **Linked List:** Insertion, Deletion and Searching.
+- **Sorting Visualizer:** Bubble Sort, Selection Sort and Insertion Sort with animations.
+- **Binary Tree:** Interactive tree operations and traversal.
 
-### 2. Queue Visualizer
-- Enqueue operation
-- Dequeue operation
-- Front and Rear operations
-- Clear Queue
-- Queue size
+## 🛠️ Technologies Used
 
-### 3. Linked List Visualizer
-- Insert at Beginning
-- Insert at End
-- Delete Node
-- Search Node
-- Clear Linked List
-
-### 4. Sorting Visualizer
-- Bubble Sort
-- Selection Sort
-- Insertion Sort
-- Random Array Generation
-- Animation Speed Control
-
-### 5. Binary Search Tree Visualizer
-- Insert Node
-- Search Node
-- Inorder Traversal
-- Preorder Traversal
-- Postorder Traversal
-- Clear Tree
-
-## Technologies Used
-
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
-- Visual Studio Code
 
-## How to Run
+## 💻 How to Run
 
 1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
+2. Open the project folder in VS Code.
 3. Open `index.html` using Live Server.
-4. Explore different visualizers.
+4. Explore the different visualizers.
 
-## Project Structure
+## 🎯 Project Purpose
 
-Data-Structure-Visualizer/
-- index.html
-- style.css
-- script.js
-- stack.html
-- stack.js
-- queue.html
-- queue.js
-- linkedlist.html
-- linkedlist.js
-- sorting.html
-- sorting.js
-- tree.html
-- tree.js
-- README.md
+The purpose of this project is to help students understand data structures through interactive operations and visual learning.
 
-## Author
+## 👩‍💻 Developer
 
-Khushi Patel
+**Khushi Patel**
 
 B.Tech Computer Science Engineering Student
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
