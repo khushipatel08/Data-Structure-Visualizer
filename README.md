@@ -37,4 +37,6 @@ B.Tech Computer Science Engineering Student
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+## 📸 Project Preview
+
+![Data Structure Visualizer](Screenshots/project-preview.png)
