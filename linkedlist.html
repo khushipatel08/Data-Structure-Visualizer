@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked List Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DS<span>Visualizer.</span></div>
+
+        <a href="index.html"
+        style="color:#38bdf8; text-decoration:none;">
+            ← Back Home
+        </a>
+    </nav>
+
+    <section class="linked-section">
+
+        <h1>Linked List Visualizer</h1>
+
+        <p class="linked-description">
+            Understand Singly Linked List operations visually.
+        </p>
+
+        <div class="linked-controls">
+
+            <input type="number" id="linkedInput"
+            placeholder="Enter a number">
+
+            <button onclick="insertBeginning()">
+                Insert Beginning
+            </button>
+
+            <button onclick="insertEnd()">
+                Insert End
+            </button>
+
+            <button onclick="deleteNode()">
+                Delete Node
+            </button>
+
+            <button onclick="searchNode()">
+                Search
+            </button>
+
+            <button onclick="clearLinkedList()">
+                Clear
+            </button>
+
+        </div>
+
+        <div class="linked-info">
+            <p>Size: <span id="linkedSize">0</span></p>
+            <p>Head: <span id="headValue">None</span></p>
+        </div>
+
+        <div class="linked-container">
+
+            <h3>Linked List Representation</h3>
+
+            <div id="linkedDisplay" class="linked-display">
+                <p>Linked List is empty.</p>
+            </div>
+
+        </div>
+
+        <p id="linkedMessage" class="linked-message">
+            Start by inserting a node!
+        </p>
+
+    </section>
+
+    <script src="linkedlist.js"></script>
+
+</body>
+</html>

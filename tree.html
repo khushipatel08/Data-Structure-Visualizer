@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DS<span>Visualizer.</span></div>
+        <a href="index.html" style="color:#38bdf8; text-decoration:none;">← Back Home</a>
+    </nav>
+
+    <section class="tree-section">
+        <h1>Binary Search Tree Visualizer</h1>
+        <p>Understand tree operations visually.</p>
+
+        <div class="tree-controls">
+            <input type="number" id="treeValue" placeholder="Enter a number">
+            <button onclick="insertNode()">Insert</button>
+            <button onclick="searchNode()">Search</button>
+            <button onclick="clearTree()">Clear Tree</button>
+        </div>
+
+        <div class="tree-traversals">
+            <button onclick="traverse('inorder')">Inorder</button>
+            <button onclick="traverse('preorder')">Preorder</button>
+            <button onclick="traverse('postorder')">Postorder</button>
+        </div>
+
+        <p id="treeMessage">Enter a number to insert into the tree.</p>
+
+        <div class="tree-container" id="treeContainer"></div>
+
+        <div class="tree-result">
+            <h3>Traversal Result</h3>
+            <p id="traversalResult">No traversal performed yet.</p>
+        </div>
+    </section>
+
+    <script src="tree.js"></script>
+</body>
+</html>

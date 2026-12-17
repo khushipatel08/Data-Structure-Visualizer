@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DS<span>Visualizer.</span></div>
+
+        <a href="index.html"
+        style="color:#38bdf8; text-decoration:none;">
+            ← Back Home
+        </a>
+    </nav>
+
+    <section class="queue-section">
+
+        <h1>Queue Visualizer</h1>
+
+        <p class="queue-description">
+            Understand Queue operations using interactive visualization.
+        </p>
+
+        <div class="queue-controls">
+
+            <input type="number" id="queueInput"
+            placeholder="Enter a number">
+
+            <button onclick="enqueueElement()">Enqueue</button>
+
+            <button onclick="dequeueElement()">Dequeue</button>
+
+            <button onclick="frontElement()">Front</button>
+
+            <button onclick="rearElement()">Rear</button>
+
+            <button onclick="clearQueue()">Clear</button>
+
+        </div>
+
+        <div class="queue-info">
+
+            <p>Queue Size: <span id="queueSize">0</span></p>
+
+            <p>Front: <span id="frontValue">None</span></p>
+
+            <p>Rear: <span id="rearValue">None</span></p>
+
+        </div>
+
+        <div class="queue-container">
+
+            <h3>Queue Representation</h3>
+
+            <div class="queue-display" id="queueDisplay">
+            </div>
+
+            <div class="queue-labels">
+                <span>FRONT</span>
+                <span>REAR</span>
+            </div>
+
+        </div>
+
+        <p id="queueMessage" class="queue-message">
+            Queue is empty. Start by adding an element!
+        </p>
+
+    </section>
+
+    <script src="queue.js"></script>
+
+</body>
+</html>

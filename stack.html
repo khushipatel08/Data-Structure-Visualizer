@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DS<span>Visualizer.</span></div>
+        <a href="index.html" style="color:#38bdf8; text-decoration:none;">
+            ← Back Home
+        </a>
+    </nav>
+
+    <section class="stack-section">
+
+        <h1>Stack Visualizer</h1>
+
+        <p class="stack-description">
+            Understand Stack operations using interactive visualization.
+        </p>
+
+        <div class="stack-controls">
+
+            <input type="number" id="stackInput"
+            placeholder="Enter a number">
+
+            <button onclick="pushElement()">Push</button>
+
+            <button onclick="popElement()">Pop</button>
+
+            <button onclick="peekElement()">Peek</button>
+
+            <button onclick="clearStack()">Clear</button>
+
+        </div>
+
+        <div class="stack-info">
+            <p>Stack Size: <span id="stackSize">0</span></p>
+            <p>Top Element: <span id="topElement">None</span></p>
+        </div>
+
+        <div class="stack-container">
+
+            <h3>Stack Representation</h3>
+
+            <div id="stackDisplay" class="stack-display">
+            </div>
+
+        </div>
+
+        <p id="message" class="stack-message">
+            Stack is empty. Start by pushing an element!
+        </p>
+
+    </section>
+
+    <script src="stack.js"></script>
+
+</body>
+</html>
