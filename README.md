@@ -1,4 +1,7 @@
 # 🌳 Data Structure Visualizer
+## 🌐 Live Demo
+
+**Explore the Project:** https://khushipatel08.github.io/Data-Structure-Visualizer/
 
 ## 📌 About the Project
 
